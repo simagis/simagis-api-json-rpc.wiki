@@ -2,7 +2,7 @@
 This is short overview Simagis Live AP. 
 You can play with interactive examples at http://host.simagis.com/live-json-rpc/examples/
 
-Demo login: **sandbox** , password: **Houston**
+Use demo login: **sandbox** , password: **Houston**
 ## General 
 Simagis API is using [Json-RPC protocol](http://json-rpc.org/) for serving client calls. API can be used via any JSON-RPC library or via regular PUT / GET calls. 
 
