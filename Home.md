@@ -7,46 +7,29 @@ Use demo login: **sandbox** , password: **Houston**
 Simagis API is using [Json-RPC protocol](http://json-rpc.org/) for serving client calls. API can be used via any JSON-RPC library or via regular PUT / GET calls. 
 
 ## Example
+This example provides walk through essential functions of API.
 
+### 1. Get list of folders in workplace
+Go to API example page: http://host.simagis.com/live-json-rpc/examples/ (Use demo login: **sandbox** , password: **Houston**)
 
-// Example of Json-RPC API for Simagis Live Server, learn more about Json-RPC at http://json-rpc.org/
-// Json-RPC Library for JavaScript http://github.com/gimmi/jsonrpcjs/
-// Demonstration: getting folder list for workspace using getFolders method
+Follow JavaScript example code on the left side of the page.
 
-1. Create Json-RPC Object
-var rpc = new jsonrpc.JsonRpc('http://host.simagis.com/live-json-rpc/api');
-var workspace = 'vk'; // User Workspace
+**Note:**  
+* You can modify code on the left side of the page to experiment with functions
+* As you go through example steps notice how URLs are formed in web browser, you can copy and use this format in PUT/GET calls
 
-// 2. Get folder list for user workspace
-rpc.call(
-    'getFolders', // Json-RPC method for getting folder list from server, mandatory
-    workspace,    // User Workspace, mandatory
-    {
-        success: showListOfFolders, // on success perform some useful actions
-        failure: showError          // on failure show error
-    }
-);
+Click `Run Code` button to generate results on the right side of the page. You will see JSON statement returned by the call as well as link for next step
 
-function showListOfFolders(result) {
-    // result: JSON object
-    // result contains list of folders for target workspace
-
-    // Show results, for demo purposes only:
-    var output = document.getElementById('output');
-    output.innerHTML = 'Result of rpc.call("getFolders", "' + workspace + '"): ';
-
-    var folders = result.folders; // JSON array of folder JSON objects
-    for (var i = 0; i < folders.length; i++) {
-        var folder = folders[i];  // folder: JSON object
-        var folderId = folder.id; // folder.id: String;
-        output.innerHTML += '<pre>' + JSON.stringify(folder, null, '    ') + '</pre>';
-        output.innerHTML += '<a href="./?rpc=getProjects&workspace='
-        + workspace + '&folderId=' + folderId + '">getProjects("' + workspace + '", "' + folderId + '")</a>';
-    }
-
-    output.innerHTML += '<hr>';
+`Result of rpc.call("getFolders", "vk"):
+{
+    "projectCount": 131,
+    "name": ".root",
+    "id": "6a602c1b-3a56-40f3-98d2-5fe0d80f63a0"
 }
+getProjects("vk", "6a602c1b-3a56-40f3-98d2-5fe0d80f63a0")
+`
+## 2. Get list of slides (a.k.a images, projects) from the folder
 
-function showError(reason) {
-    alert('Method call failed because of ' + reason);
-}
+Click on `getProjects` link to get the next API URL: http://host.simagis.com/live-json-rpc/examples/?rpc=getProjects&workspace=vk&folderId=6a602c1b-3a56-40f3-98d2-5fe0d80f63a0
+
+You can see that information from the previous step is encoded in URL
