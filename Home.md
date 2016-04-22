@@ -28,7 +28,12 @@ Click `Run Code` button to generate results on the right side of the page. You w
 }
 getProjects("vk", "6a602c1b-3a56-40f3-98d2-5fe0d80f63a0")
 `
-### 2. Get list of slides (a.k.a images, projects) from the folder
+### 2. Get list of projects from folder
+**Note:**  
+* images, slides, documents are called **projects** in Simagis Live
+* Simagis server operates with two entities: **projects** and **folders** 
+* There is only one level of folders in Simagis , folder can contain only projects, no other folders
+* .root folder contains projects that are not in folders
 
 Click on `getProjects` link to get the next API URL: http://host.simagis.com/live-json-rpc/examples/?rpc=getProjects&workspace=vk&folderId=6a602c1b-3a56-40f3-98d2-5fe0d80f63a0
 
