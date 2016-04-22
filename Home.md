@@ -13,7 +13,7 @@ Simagis API is using [Json-RPC protocol](http://json-rpc.org/) for serving clien
 // Json-RPC Library for JavaScript http://github.com/gimmi/jsonrpcjs/
 // Demonstration: getting folder list for workspace using getFolders method
 
-// 1. Create Json-RPC Object
+1. Create Json-RPC Object
 var rpc = new jsonrpc.JsonRpc('http://host.simagis.com/live-json-rpc/api');
 var workspace = 'vk'; // User Workspace
 
