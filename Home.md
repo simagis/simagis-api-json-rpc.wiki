@@ -97,4 +97,4 @@ API calls:
  from specified compression level of the image pyramid
 * **Live Image** - will return a link to open image in we viewer
 
-Follow links to explore methods, settings and results 
+Follow links on example page to explore methods, settings and results 
