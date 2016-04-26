@@ -2,7 +2,7 @@
 This is short overview of Simagis Live API. This API provides access for third-party applications to image raster data, metadata, markers(annotations) and other server resources required for image analysis and visual recognition applications.
 
 You can play with interactive examples at http://host.simagis.com/live-json-rpc/examples/
-Use demo login: **sandbox** , password: **Houston**
+Use demo login: **api_sandbox** , password: **Demo**
 
 **Note:** This overview only covers basic API functions for getting data from the server. Full API also includes functions for sending results back to the server for visualization and reporting. To learn full features of API contact development team support@simagis.com
  
