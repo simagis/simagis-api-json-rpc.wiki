@@ -4,6 +4,8 @@ This is short overview of Simagis Live API. This API provides access for third-p
 You can play with interactive examples at http://host.simagis.com/live-json-rpc/examples/
 Use demo login: **api_sandbox** , password: **Demo**
 
+You can also download from this repository and and try our **dataset creation utility** that uses this API.
+
 **Note:** This overview only covers basic API functions for getting data from the server. Full API also includes functions for sending results back to the server for visualization and reporting. To learn full features of API contact development team support@simagis.com
  
 ## General 
